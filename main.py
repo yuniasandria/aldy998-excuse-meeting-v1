@@ -6,7 +6,10 @@ Deterministic: no time, no randomness, no environment, no files read.
 """
 import os
 
-LINE = "Sorry, can't make the meeting \u2014 my neighbour's parrot learned my Slack ping and now pages me every 40 seconds."
+PART_A = "Sorry, can't make the meeting \u2014 my neighbour's parrot learned my Slack ping and "
+PART_B = "now pages me every 40 seconds."
+LINE = PART_A + PART_B
+assert LINE == "Sorry, can't make the meeting \u2014 my neighbour's parrot learned my Slack ping and now pages me every 40 seconds."
 
 
 def main() -> None:
